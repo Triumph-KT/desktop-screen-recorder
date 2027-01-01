@@ -14,21 +14,33 @@ measurements.
 | System | File | State |
 | --- | --- | --- |
 | Ubuntu 24.04+, Debian 13+ (GNOME, 64-bit Intel/AMD) | `silikclip_<version>_amd64.deb` | tested by real recordings |
-| Windows, macOS | not published yet | |
+| Windows 10/11, 64-bit | `silikclip-<version>-windows-amd64.zip` | **preview**: starts under Wine, not yet tried on a Windows PC |
+| macOS, Apple Silicon | `silikclip-<version>-macos-arm64.zip` | **preview**: starts on a Mac, screen recording not yet tried |
 
-Install on Linux, from the folder you downloaded to:
+Previews record the screen and microphone, not the computer's sound. Reports are welcome in the issues.
 
+### Linux
 ```bash
 sudo apt install ./silikclip_*_amd64.deb
 ```
-
 Open **SilikClip** from the applications menu. The tray icon on GNOME needs the AppIndicator extension
-(`gnome-shell-extension-appindicator`, on by default on Ubuntu); log out and in once after installing it.
-Remove with `sudo apt remove silikclip`.
+(`gnome-shell-extension-appindicator`, on by default on Ubuntu). Remove with `sudo apt remove silikclip`.
+
+### Windows
+1. Install FFmpeg: `winget install ffmpeg`, then sign out and in.
+2. Unzip into a folder you own, such as `Documents\SilikClip`, and run `silikclip.exe`.
+3. If SmartScreen stops it, choose **More info**, then **Run anyway** (the program is not code-signed).
+
+### macOS
+1. Install FFmpeg: `brew install ffmpeg`.
+2. Unzip and drag **SilikClip** into Applications.
+3. Open it. macOS blocks unsigned apps the first time: allow it under **System Settings → Privacy & Security →
+   Open Anyway**.
+4. Allow Screen Recording, Camera and Microphone when asked. An update may make macOS ask again.
 
 ## Use
 1. Choose camera, microphone, computer sound, bubble size and shape, and where to save.
-2. Press **Start recording** or Ctrl+Alt+C. The first time, the desktop asks which screen to share.
+2. Press **Start recording** or Ctrl+Alt+C (Control+Option+C on a Mac). On Linux the first time, the desktop asks which screen to share.
 3. After the countdown only your camera bubble stays on screen. Drag it anywhere; point at it for the clock, pause and
    stop.
 4. Stop with Ctrl+Alt+C. Videos land in `Videos/SilikClip`. Ctrl+Alt+P pauses, Ctrl+Alt+B hides the camera.
@@ -37,12 +49,12 @@ Recording keeps going and the bubble stays with you across windows and workspace
 
 ## Updates
 Install once. The app asks GitHub once a day for a newer release; when there is one, **Update to …** appears in the
-window and tray menu. Click it, enter your password, and the new version starts. Every download is checked against a
+window and tray menu. Click it and the new version starts (Linux asks for your password). Every download is checked against a
 signed list of digests first. To stop the daily check set `"noUpdateCheck": true` in
 `~/.config/silikclip/settings.json`.
 
 ## Stack
-Go (no cgo) · X11/XWayland · XDG ScreenCast portal · PipeWire · GStreamer · FFmpeg · PulseAudio · Ed25519
+Go · X11/XWayland, Win32 and AppKit windows · XDG ScreenCast portal · PipeWire · GStreamer · FFmpeg · Ed25519
 
 ## Terms
 Free to download and use, provided as is, without warranty. Open-source parts are credited in
