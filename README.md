@@ -45,6 +45,8 @@ Open **SilikClip** from the applications menu. The tray icon on GNOME needs the 
    stop.
 4. Stop with Ctrl+Alt+C. Videos land in `Videos/SilikClip`. Ctrl+Alt+P pauses, Ctrl+Alt+B hides the camera.
 
+Saved videos are evened to a standard loudness. On Linux an overloaded microphone is turned down for you.
+
 Recording keeps going and the bubble stays with you across windows and workspaces. One screen is recorded.
 
 ## Updates
