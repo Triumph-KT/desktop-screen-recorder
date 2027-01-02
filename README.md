@@ -39,7 +39,8 @@ Open **SilikClip** from the applications menu. The tray icon on GNOME needs the 
 4. Allow Screen Recording, Camera and Microphone when asked. An update may make macOS ask again.
 
 ## Use
-1. Choose camera, microphone, computer sound, bubble size and shape, and where to save.
+1. Choose camera, microphone, computer sound, bubble size, shape and background (light or strong blur, or one of eight
+   colours, worked out on your computer), and where to save.
 2. Press **Start recording** or Ctrl+Alt+C (Control+Option+C on a Mac). On Linux the first time, the desktop asks which screen to share.
 3. After the countdown only your camera bubble stays on screen. Drag it anywhere; point at it for the clock, pause and
    stop.
