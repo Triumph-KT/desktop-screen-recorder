@@ -42,8 +42,8 @@ Open **SilikClip** from the applications menu. The tray icon on GNOME needs the 
 1. Choose camera, microphone, computer sound, bubble size, shape and background (light or strong blur, or one of eight
    colours, worked out on your computer), and where to save.
 2. Press **Start recording** or Ctrl+Alt+C (Control+Option+C on a Mac). On Linux the first time, the desktop asks which screen to share.
-3. After the countdown only your camera bubble stays on screen. Drag it anywhere; point at it for the clock, pause and
-   stop.
+3. After the countdown only your camera bubble stays on screen. Drag it anywhere; point at it for pause, stop, discard and hide.
+   A clock stays on the bubble. Stop, discard and hide pause first and ask you to confirm.
 4. Stop with Ctrl+Alt+C. Videos land in `Videos/SilikClip`. Ctrl+Alt+P pauses, Ctrl+Alt+B hides the camera.
 
 Saved videos are evened to a standard loudness. On Linux an overloaded microphone is turned down for you.
